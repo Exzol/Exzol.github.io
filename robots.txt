@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exzol.github.io/sitemap.xml
